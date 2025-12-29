@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Little Finger ROM Analyzer</title>
+<style>
+body { font-family:sans-serif; background:#111; color:#eee; text-align:center; }
+button { font-size:18px; padding:10px 20px; }
+#result { margin-top:20px; }
+</style>
+</head>
+<body>
+
+<h2>小指 可動域一括計測</h2>
+<p>
+ひじを机に置き、<br>
+小指が横から見える位置で<br>
+ゆっくり最大まで曲げてください。
+</p>
+
+<input type="file" id="videoInput" accept="video/*"><br><br>
+<button onclick="analyze()">解析する</button>
+
+<div id="result"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js"></script>
+<script src="analyze.js"></script>
+</body>
+</html>
